@@ -1,0 +1,3 @@
+/Users/leozheng/Desktop/Tetris/build/CMakeFiles/Tetris.dir
+/Users/leozheng/Desktop/Tetris/build/CMakeFiles/edit_cache.dir
+/Users/leozheng/Desktop/Tetris/build/CMakeFiles/rebuild_cache.dir
