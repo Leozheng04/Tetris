@@ -2,6 +2,14 @@
 
 I built this desktop version of Tetris in C++ using raylib. Move and rotate the falling pieces to fill horizontal rows, clear lines, and build your score.
 
+## Features
+
+- **Seven classic pieces** — Each set includes all seven tetrominoes in a random order.
+- **Keyboard controls** — Use the left and right arrow keys to move, up to rotate, and down to drop a piece one row.
+- **Line clearing** — Fill a horizontal row to clear it and move the blocks above it down.
+- **Live scoring** — Earn 1 point each time a piece moves down one row and 100 points per cleared line. Clear four lines at once for a 400-point bonus.
+- **Quick restart** — Press an arrow key on the game-over screen to start a new round.
+- 
 ## Screenshots
 
 | Opening | Midgame | Game Over |
