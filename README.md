@@ -56,5 +56,8 @@ cmake --build build-local
 | ↓ | Move the piece down one row |
 | Any arrow key after game over | Start a new game |
 
-## Screenshots 
+## Screenshots
 
+| Opening | Midgame | Game Over |
+| --- | --- | --- |
+| ![First piece falling](screenshots/opening.png) | ![Pieces stacking up](screenshots/midgame.png) | ![Game over screen](screenshots/game-over.png) |
