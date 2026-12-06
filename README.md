@@ -60,4 +60,4 @@ cmake --build build-local
 
 | Opening | Midgame | Game Over |
 | --- | --- | --- |
-| ![First piece falling](screenshots/opening.png) | ![Pieces stacking up](screenshots/midgame.png) | ![Game over screen](screenshots/endgame.png) |
+| ![First piece falling](screenshots/opening.png) | ![Pieces stacking up](screenshots/endgame.png) | ![Game over screen](screenshots/midgame.png) |
