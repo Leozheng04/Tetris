@@ -2,6 +2,12 @@
 
 I built this desktop version of Tetris in C++ using raylib. Move and rotate the falling pieces to fill horizontal rows, clear lines, and build your score.
 
+## Screenshots
+
+| Opening | Midgame | Game Over |
+| --- | --- | --- |
+| ![First piece falling](screenshots/opening.png) | ![Pieces stacking up](screenshots/endgame.png) | ![Game over screen](screenshots/midgame.png) |
+
 ## What you need
 
 - **CMake 3.31.3 or newer** to configure and build the project.
@@ -56,8 +62,3 @@ cmake --build build-local
 | ↓ | Move the piece down one row |
 | Any arrow key after game over | Start a new game |
 
-## Screenshots
-
-| Opening | Midgame | Game Over |
-| --- | --- | --- |
-| ![First piece falling](screenshots/opening.png) | ![Pieces stacking up](screenshots/endgame.png) | ![Game over screen](screenshots/midgame.png) |
